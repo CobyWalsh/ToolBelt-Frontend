@@ -218,6 +218,75 @@ body {
   color: #fdfdfd;
 }
 
+.handyman-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh; /* ensures it takes up most of the viewport */
+  padding: 2rem;
+  text-align: center; /* centers text inside */
+}
+
+.handyman-intro {
+  max-width: 900px; /* keeps text from stretching too wide */
+  margin: 0 auto;
+}
+
+.handyman-intro h2 {
+  font-size: 2.5rem; /* larger heading */
+  padding-top: 7rem;
+  margin-bottom: 1.5rem;
+  color: black; /* optional: make it look bold/clean */
+}
+
+.handyman-intro p {
+  font-size: 1.45rem; /* larger paragraph text */
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  color: white; /* optional softer dark gray for readability */
+}
+
+.handyman-intro a {
+  color: #C7AE6A; /* matches your brand gold */
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.subscription-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 80vh;
+  padding: 2rem;
+  text-align: center;
+}
+
+.subscription-intro {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.subscription-intro h2 {
+  font-size: 2.5rem;
+  padding-top: 7rem;
+  margin-bottom: 1.5rem;
+  color: black;
+}
+
+.subscription-intro p {
+  font-size: 1.45rem;
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  color: white;
+}
+
+.subscription-intro a {
+  color: #C7AE6A;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+
 .services-section {
   text-align: center;
   margin-top: 2rem;
